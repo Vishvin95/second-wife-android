@@ -1,0 +1,5 @@
+[versions]
+azure-storage-blob = "12.25.0"
+
+[libraries]
+azure-storage-blob = { module = "com.azure:azure-storage-blob", version.ref = "azure-storage-blob" }
